@@ -3,7 +3,7 @@ const nextConfig = {
   /* config options here */
   // Fix workspace root warning
   experimental: {
-    turbo: {
+    turbopack: {
       root: __dirname
     }
   }
